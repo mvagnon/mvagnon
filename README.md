@@ -15,7 +15,7 @@
 
 ### Actively Maintained
 
-- **🍛 [Boilerplates](https://github.com/mvagnon/boilerplates)** &bull; Agent-native Turborepo containing React & React Native boilerplates, including CI, pre-commit hooks, Orval configuration and much more.
+- **🍛 [Boilerplates](https://github.com/mvagnon/react-boilerplate)** &bull; Agent-native Turborepo containing React & React Native boilerplates, including CI, pre-commit hooks, Orval configuration and much more.
 - **🌐 [Portfolio](https://github.com/mvagnon/mvagnon-portfolio)** &bull; Personal web portfolio.
 
 ### Deprecated
